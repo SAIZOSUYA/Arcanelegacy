@@ -1,0 +1,11 @@
+{
+  "title": "Arcane Legacy – The Forgotten Realms",
+  "description": "Explore a magical fantasy world, cast spells, battle enemies, and complete quests in a browser-based adventure for wizard-game fans.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
